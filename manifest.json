@@ -1,0 +1,21 @@
+{
+  "name": "The Marauder's Map",
+  "short_name": "Marauder's Map",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#2a1a15",
+  "theme_color": "#2a1a15",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/3304/3304567.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/3304/3304567.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

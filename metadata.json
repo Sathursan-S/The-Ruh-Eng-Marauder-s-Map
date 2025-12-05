@@ -1,0 +1,8 @@
+{
+  "name": "The Marauder's Map",
+  "description": "A magical, interactive map of the university revealed only to those who swear they are up to no good.",
+  "requestFramePermissions": [
+    "microphone",
+    "geolocation"
+  ]
+}
